@@ -1,0 +1,16 @@
+{
+  "name": "travelwithme",
+  "version": "1.0.0",
+  "description": "basic angularjs travel blog site",
+  "license": "ISC",
+  "author": "suresh",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "angular": "^1.8.2",
+    "angular-route": "^1.8.3"
+  }
+}

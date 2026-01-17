@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html ng-app="myapp">
+
+<head>
+  <title>Travel With Me</title>
+  <script src="./node_modules/angular/angular.js">
+  </script>
+  <script src="./node_modules/angular-route/angular-route.js">
+  </script>
+  <script src="./scripts/app.js">
+  </script>
+</head>
+
+<body style="padding: 20px;">
+  <h1>Travel With Me</h1>
+
+  <nav>
+    <ul>
+      <li><a href="#!/">Home</a></li>
+      <li><a href="#!/login">Login</a></li>
+      <li><a href="#!/registration">Registration</a></li>
+    </ul>
+  </nav>
+  <div ng-view>
+
+  </div>
+</body>
+
+</html>

@@ -1,7 +1,13 @@
-<form method="post">
-  <label for="name">Email</label>
-  <input type="text" name="name" value="" placeholder="your full name">
-  <label for="password">Password</label>
-  <input type="password" name="password" value="" placeholder="your full name">
-  <button type="submit">submit</button>
-</form>
+<div class="container" ng-controller="loginController">
+  <form method="post">
+    <label for="name">Email</label>
+    <input type="text" name="name" value="" placeholder="example123@email.fun" ng-model="login_firstname"
+      ng-copy="login_firstname_copy()" ng-paste="login_firstname_paste()" ng-cut="login_firstname_cut()">
+
+    <label for="password">Password</label>
+    <input type="password" name="password" value="" ng-model="login_pass" ng-copy="login_pass_copy()"
+      ng-paste="login_pass_paste()" ng-cut="login_pass_cut()">
+    <button type="submit">Login</button>
+  </form>
+  <a href="/registration">Go to registration</a>
+</div>

@@ -1,7 +1,45 @@
-<form method="post">
-  <label for="name">Email</label>
-  <input type="text" name="name" value="" placeholder="your full name">
+<form method="post" name="registerForm" class="container" style="max-width:600px;">
+
+  <label for="name">Full Name</label>
+  <input type="text" name="name" value="" placeholder="example" ng-model="name" required>
+
+  <label for="email">Email</label>
+  <input type="text" name="email" value="" placeholder="example23@email.fun" ng-model="email" required>
+
   <label for="password">Password</label>
-  <input type="password" name="password" value="" placeholder="your full name">
-  <button type="submit">submit</button>
+  <input type="password" name="password" value="" ng-model="password" required>
+
+  <label for="confpassword">Conform Password</label>
+  <input type="password" name="confpassword" value="" ng-model="conformpassword">
+
+  <label for="bdate">Select Birth Date</label>
+  <input type="date" name="bdate" ng-model="bdate">
+
+  <label for="mobileno">Mobile No</label>
+  <input type="tel" pattern="[6-9][0-9]{9}" maxlength="10" name="mobileno" ng-model="mnumber"
+    placeholder="10-digit indian mobile number" required>
+
+  <label for="gender">Gender</label>
+  <input type="radio" value="male" id="male" name="gender" ng-model="gender" required>
+  <label for="male">Male</label>
+  <input type="radio" value="female" id="female" name="gender" ng-model="gender" required>
+  <label for="female">Female</label>
+
+  <h4 for="city" style="margin-top: 20px;">Interested City</h4>
+
+  <p>Select City</p>
+  <div class="grid" style="padding: 10px; margin: 8px;">
+    <button class="outline" style="padding: 3px; display: flex; justify-content: center;"
+      ng-repeat="city in unselectedcities" ng-click="selectCity(city)">{{city}}</p>
+  </div>
+
+  <p>Selected City</p>
+  <div class="grid" style="padding: 10px;">
+    <button class="outline" style="padding: 3px; display: flex; justify-content: center;"
+      ng-repeat="city in selectedcities" ng-click="unselectedCity(city)">{{city}}</p>
+  </div>
+
+  <button ng-click="register()">Register</button>
+  <a href="/login">Go to login</a>
+
 </form>
